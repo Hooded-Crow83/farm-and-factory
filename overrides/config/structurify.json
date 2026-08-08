@@ -1,0 +1,83 @@
+{
+  "config_version": "2.0.28",
+  "config_datetime": "2026-08-04_17-31-11",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": true,
+    "enable_global_spacing_and_separation_modifier": true,
+    "global_spacing_and_separation_modifier": 2.0
+  },
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "createmechanicalcompanion:illager_workshop",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:amazon_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:asian_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:barbarian_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:caledonia_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:colonial_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:desert_camp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:desertoasis_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:incan_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:lostmesacity_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:medieval_birch_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:medieval_dark_oak_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:medieval_oak_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:medieval_spruce_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:ship",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:shire_colony",
+      "is_disabled": true
+    },
+    {
+      "name": "minecolonies:warpednetherlands_colony",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}

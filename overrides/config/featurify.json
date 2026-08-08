@@ -1,0 +1,8 @@
+{
+  "config_version": "1.0.4",
+  "config_datetime": "2026-07-20_06-21-21",
+  "global": {
+    "disable_all_placed_features": false
+  },
+  "placed_features": []
+}

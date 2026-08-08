@@ -1,0 +1,27 @@
+# Minecraft Runtime & Instance Folders
+.minecraft/
+bin/
+cache/
+logs/
+resourcepacks/
+saves/
+screenshots/
+shaderpacks/
+usercache.json
+usernamecache.json
+options.txt
+optionsof.txt
+
+# Mod Loader & Build Directories
+.gradle/
+build/
+run/
+
+# Mods Folder
+# Only ignore the mods folder if you use a manifest/updater tool like Packwiz.
+# If you are forcing raw jars into Git (not recommended), comment out the line below.
+mods/
+
+# OS-specific files
+.DS_Store
+Thumbs.db

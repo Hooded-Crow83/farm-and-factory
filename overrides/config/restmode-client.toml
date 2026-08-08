@@ -1,0 +1,90 @@
+#AFK detection thresholds
+[afk]
+	#Seconds of inactivity before light AFK
+	# Default: 20
+	# Range: 5 ~ 7200
+	lightThresholdSeconds = 20
+	#Seconds of inactivity before deep AFK
+	# Default: 60
+	# Range: 10 ~ 7200
+	deepThresholdSeconds = 60
+	#Seconds after losing window focus before reducing FPS
+	# Default: 15
+	# Range: 1 ~ 60
+	unfocusedThresholdSeconds = 15
+
+#Target FPS values for each rest state
+[fps]
+	#FPS limit during light AFK
+	# Default: 30
+	# Range: 1 ~ 120
+	lightAfkFps = 30
+	#FPS limit during deep AFK
+	# Default: 10
+	# Range: 1 ~ 60
+	deepAfkFps = 10
+	#FPS limit when window is unfocused
+	# Default: 10
+	# Range: 1 ~ 60
+	unfocusedFps = 10
+
+#Smooth transition speeds (FPS change per game tick, 20 ticks = 1 second)
+[transition]
+	#FPS decrease per tick when reducing
+	# Default: 1
+	# Range: 1 ~ 10
+	rampDownStep = 1
+
+#Rest mode behavior
+[behavior]
+	#When to exit rest mode: any_activity or escape_only
+	exitRestModeOn = "any_activity"
+	#Block keyboard movement while resting in escape_only mode
+	blockInputDuringEscRest = false
+
+#Sound fade settings
+[sound]
+	#Gradually mute sound when entering rest mode
+	fadeEnabled = true
+	#Seconds to fully mute sound
+	# Default: 5
+	# Range: 1 ~ 30
+	fadeSeconds = 5
+
+#Visual overlay settings
+[overlay]
+	#Darken the screen behind the overlay while resting
+	dimEnabled = true
+	#Background darkness while resting (0.0 = transparent, 1.0 = fully black)
+	# Default: 0.7
+	# Range: 0.05 ~ 0.9
+	dimMaxAlpha = 0.7
+	#Show overlay image while resting. A custom config PNG overrides the built-in default image
+	catEnabled = true
+	#Path to custom overlay PNG. Relative paths start in the Minecraft config folder
+	catImagePath = "restmode/sleep_overlay.png"
+	#Overlay position: top_left, top_center, top_right, center_left, center, center_right, bottom_left, bottom_center, bottom_right
+	catPosition = "top_center"
+	#Overlay size from 1 to 10
+	# Default: 6
+	# Range: 1 ~ 10
+	catSize = 6
+	#Overlay image opacity while resting
+	# Default: 1.0
+	# Range: 0.1 ~ 1.0
+	catOpacity = 1.0
+	#Legacy maximum screen fraction used by older versions. catSize is used for rendering now
+	# Default: 0.5
+	# Range: 0.1 ~ 1.0
+	catMaxScreenFraction = 0.5
+
+#Extra performance reductions while resting
+[performance]
+	#Set particles to Minimal while resting, then restore the previous setting
+	reduceParticles = true
+	#Lower simulation distance while resting, then restore the previous setting
+	reduceSimulationDistance = true
+	#Simulation distance while resting
+	# Default: 5
+	# Range: 5 ~ 32
+	restSimulationDistance = 5

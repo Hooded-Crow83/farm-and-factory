@@ -1,0 +1,37 @@
+[stamina]
+	#Multiplier applied to the base stamina cost of every Better Combat swing. Set to 0 to disable melee stamina costs.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	melee_stamina_consumption = 1.0
+	#Additional multiplier for two-handed attacks. Stacks with melee_stamina_consumption.
+	# Default: 1.5
+	# Range: 0.0 ~ 10.0
+	two_handed_stamina_consumption = 1.5
+	#Additional multiplier for one-handed and dual-wield attacks. Stacks with melee_stamina_consumption.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	one_handed_stamina_consumption = 1.0
+	#Base stamina drained per second while drawing/charging a ranged weapon. Datapack values are added to this. Set to 0 to disable the base drain.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	ranged_stamina_consumption = 5.0
+	#Base stamina cost of a successful shield block. Blocked damage and datapack values are added to this.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	block_stamina_consumption = 10.0
+	#Additional stamina cost for a successful projectile block. Charged only once, together with the normal block cost.
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	block_projectile_stamina_consumption = 5.0
+	#Ticks before stamina can begin regenerating after a melee swing. 20 ticks = 1 second.
+	# Default: 40
+	# Range: 0 ~ 400
+	melee_regen_delay_ticks = 40
+	#Ticks before stamina can begin regenerating after releasing a ranged weapon.
+	# Default: 10
+	# Range: 0 ~ 400
+	ranged_regen_delay_ticks = 10
+	#Ticks before stamina can begin regenerating after a successful shield block.
+	# Default: 10
+	# Range: 0 ~ 400
+	block_regen_delay_ticks = 10

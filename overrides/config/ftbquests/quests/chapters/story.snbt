@@ -1,0 +1,371 @@
+{
+	autofocus_id: "58120F1AB50496B7"
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "story"
+	group: ""
+	icon: {
+		components: {
+			"ftbquests:icon": "ftbquests:textures/gui/arrow_collapsed.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "1486895FB68B0F08"
+	images: [
+		{
+			height: 1.9d
+			id: "63A6EA5A641B6871"
+			image: "kubejs:textures/quests/title_border.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			height: 1.45d
+			id: "7518DEC6ABE19122"
+			image: "ftbquests:block/screen_front"
+			order: -1
+			rotation: 0.0d
+			width: 11.5d
+			x: 0.0d
+			y: -2.75d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:book"
+			}
+			icon_scale: 1.5d
+			id: "06FA847D235F3445"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "169F7B9B9C8E7618"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: -2.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "supplementaries:item/wrench"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.25d
+			id: "0186A5B9E6EAE479"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "777EF3F59CD7159F"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -2.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/icon/search.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.3d
+			id: "7658031A2D941FA5"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "047518430B25BE80"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -2.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			icon_scale: 1.3d
+			id: "58120F1AB50496B7"
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "05FBF137983DE781"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbquests:item/book"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.5d
+			id: "4ED25F904208FCC1"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "6BA8E9D76F65CD0E"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: -2.75d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:andesite"
+			}
+			id: "35D71AB41E3127FF"
+			size: 1.0d
+			tasks: [{
+				count: 32L
+				id: "72519B8853C1365C"
+				item: { count: 1, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			icon: {
+				id: "sawmill:sawmill"
+			}
+			id: "1C3DBD984E973953"
+			tasks: [{
+				id: "0477EB8B42D0961F"
+				item: { count: 1, id: "sawmill:sawmill" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			icon_scale: 1.25d
+			id: "579E50D9449872AD"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "32400303AF3BC332"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -1.125d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "114534F59500DF73"
+			tasks: [{
+				id: "7C65BDDD49E80854"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:chests)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"7F972B3D9AF131FC"
+				"35D71AB41E3127FF"
+				"6401E42DBD93997A"
+			]
+			entity_vis_size: 1.0f
+			id: "1ADE21F3A1856D14"
+			tasks: [{
+				id: "3DEDD097FD6D3A1F"
+				item: { count: 1, id: "unify:brass_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_until_deps_complete: true
+			id: "7F972B3D9AF131FC"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				icon: {
+					id: "minecraft:obsidian"
+				}
+				id: "478052DA1DB1CA55"
+				type: "dimension"
+			}]
+			x: -3.25d
+			y: 0.75d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1B57F6F420F3B000"
+			tasks: [{
+				id: "63E70BBAB74177F3"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 2.75d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "46B9E8C825098695"
+			rewards: [
+				{
+					id: "24D222319FDC8F7C"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "404E3A8B5E328D6E"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "615584437A5AF0A7"
+					item: {
+						count: 1
+						id: "solcarrot:food_book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "65410D3B6172AC6A"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["579E50D9449872AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "1FA35D9B9C012809"
+			tasks: [{
+				icon: {
+					id: "minecraft:chainmail_chestplate"
+				}
+				id: "7B4CB1DB1C9CF261"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:armors)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["46B9E8C825098695"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "mynethersdelight:nether_bricks_stove"
+			}
+			id: "55535225BDBDF6FD"
+			tasks: [{
+				id: "420E0C7B6D76F54D"
+				item: { count: 1, id: "mynethersdelight:nether_bricks_stove" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["55535225BDBDF6FD"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ends_delight:end_stove"
+			}
+			id: "25FE3E7DA0D58F67"
+			tasks: [{
+				icon: {
+					id: "ends_delight:end_stove"
+				}
+				id: "228A87E6E6DAFD50"
+				item: { components: { "ftbquests:missing_item": "ends_delight:end_stove" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.75d
+		}
+		{
+			dependencies: ["1ADE21F3A1856D14"]
+			entity_vis_size: 1.0f
+			id: "77EF3B4F770E5471"
+			tasks: [{
+				id: "36285B2432F4510B"
+				item: { count: 1, id: "oritech:foundry_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77EF3B4F770E5471"]
+			entity_vis_size: 1.0f
+			id: "43C71BED3454EB1A"
+			tasks: [{
+				id: "3628AB50D368EAF6"
+				item: { count: 1, id: "tempad:chronometer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F2CE751C46C35CE"
+			tasks: [{
+				id: "586BD09EB1277E4A"
+				item: { count: 1, id: "minecolonies:supplycampdeployer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+	]
+}
